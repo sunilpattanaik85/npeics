@@ -1,0 +1,81 @@
+Trade Mark Africa(TMA) has supported the development of digital National Plant Export and Import
+Certification Systems in Ethiopia, Kenya, Mozambique and Tanzania and support
+other countries that TMA has presence in the near future. The objective of this
+initiative is to modernize and streamline the process of issuing and exchanging
+electronic phytosanitary certificates, ensuring compliance with international
+standards, expediting cross-border trade, and minimizing the risk of pest and
+disease outbreaks. To extend the impact of this initiative, TMA intends to
+standardize the system across African countries, making it scalable, adaptable, and
+replicable.
+
+The following steps are common throughout assesses systems;
+1. Application: A customer applies for export certificate or import permit
+2. Vetting: An application for import permit or export certificate undergo vetting at
+the NPPO
+3. Inspection: Inspection is conducted to each plant import/export consignment
+4. Payment: For each plant import/export, a bill is generated for payment
+5. Certificate/Permit: A phytosanitary certificate / Import Permit is printed and
+stamped before issuing to the customer
+
+Core functionalities for phytosanitary processes includes those related to Import Regulation and Quarantine, Export
+Certification, Pest Surveillance and Monitoring, Pest Management and Control and Pest Risk Analysis (PRA). The following
+core functionalities are implemented in reviewed systems.
+1 Plant Export Certification
+A. Customer/Agent 1. Registration
+2. Application for Phytosanitary
+certification
+Process of applying for export certificate,
+3. Consignees Management
+4. Producers Management
+5. Storage Locations Management
+6. Farms Management
+7. Low Risk Commodity Facilities
+Management
+8. Phytosanitary certificate Management Offer options for phyto consignment
+split, consignment consolidation and
+certificate re-print
+9. Agent Management (Customer) Offer options for approval of authorized
+agents
+B. NPPO 1. Phytosanitary application processing
+2. Inspection
+NPEICS BRD
+14
+No Functionality Group Module Remarks
+3. Phytosanitary certificates
+Management
+4. Transit (One-Time Export) Processing
+2 Plant Import Permit
+A. Customer/Agent 1. Registration
+2. Application for Plant import permit
+3. Application for evaluation
+4. Application for inspection Apply for facility or consignment
+inspection
+5. Pest Risk Analysis(PRA) Request
+6. Facilities Management
+7. Exporters Management
+B. NPPO 1. Plant Import Permit Application
+processing
+2. Evaluation Application processing
+3. Inspection Application processing Processing of inspection request for
+either facilities or consignment
+4. Pest Risk Analysis(PRA) request
+processing
+Scheduling for PRA, Lab Analysis &
+Reporting
+5. Transit (One-time Import) Application
+processing
+3 Inspection
+A. Customer 1. Inspection Request
+NPEICS BRD
+15
+No Functionality Group Module Remarks
+B. NPPO 1. Inspection request processing
+2. Inspection Management Options to manage inspections including
+initiating regular and impromptu
+inspections
+4 Re-Export
+A. Customer/Agent 1. Application for Re-Export
+B. NPPO 2. Process Re-Export Application
+5 Transit
+A. Customer/Agent 1. Application for Transit
+B. NPPO 2. Process transit application
